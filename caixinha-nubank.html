@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Caixinha Nubank</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #f6f7fb;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+    }
+    .caixinha-nubank {
+      background: linear-gradient(135deg, #a374fa 75%, #820ad1 100%);
+      width: 350px;
+      border-radius: 22px;
+      padding: 32px 28px 28px 28px;
+      color: #fff;
+      box-shadow: 0 4px 32px 0 rgba(0, 0, 0, 0.15);
+      position: relative;
+    }
+    .caixinha-nubank .logo {
+      display: flex;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+    .caixinha-nubank .logo span {
+      font-weight: bold;
+      font-size: 1.15em;
+      margin-left: 10px;
+      letter-spacing: 0.5px;
+    }
+    .caixinha-nubank .valor {
+      font-size: 2.6em;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+    .caixinha-nubank .label {
+      font-size: 1em;
+      opacity: 0.85;
+      margin-bottom: 10px;
+    }
+    .caixinha-nubank .icon {
+      width: 28px;
+      height: 28px;
+      background: #ffffff12;
+      border-radius: 50%;
+      margin-right: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    /* Nubank-style icon (simplified 'nu') */
+    .nubank-svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="caixinha-nubank">
+    <div class="logo">
+      <div class="icon">
+        <svg class="nubank-svg" viewBox="0 0 22 22" fill="none">
+          <path d="M4 17V7.5C4 5.567 5.567 4 7.5 4C9.433 4 11 5.567 11 7.5V17" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M18 5V14.5C18 16.433 16.433 18 14.5 18C12.567 18 11 16.433 11 14.5V5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span>Caixinha Nubank</span>
+    </div>
+    <div class="valor">R$ 8.880,00</div>
+    <div class="label">Valor disponível</div>
+  </div>
+</body>
+</html>
